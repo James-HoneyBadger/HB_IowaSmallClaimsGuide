@@ -2,6 +2,8 @@
 
 # Honey Badger Guide to Understanding the Iowa Small Claims Court
 
+*Honey Badger Universe LLC*
+
 **IMPORTANT — EDUCATIONAL MATERIAL ONLY. NOTHING IN THIS PROJECT IS LEGAL ADVICE.** Seek qualified, licensed Iowa legal counsel for any clarification or questions about your own circumstances. Verify current statutes, court rules, forms and orders before acting. This is an independent project, not affiliated with or endorsed by any court, government agency or organization.
 
 ## Purpose
