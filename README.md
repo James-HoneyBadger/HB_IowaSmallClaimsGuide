@@ -1,4 +1,4 @@
-<p align="center"><img src="hb-classic-banner.svg" alt="Iowa Small Claims Guide — Independent educational resources; Honey Badger Universe" width="960"></p>
+<p align="center"><img src="hb-classic-banner.svg" alt="Iowa Small Claims Guide — Independent educational resources; Honey Badger Universe LLC" width="960"></p>
 
 # Honey Badger Guide to Understanding the Iowa Small Claims Court
 
