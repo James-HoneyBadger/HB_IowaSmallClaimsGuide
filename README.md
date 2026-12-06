@@ -29,3 +29,5 @@ No software installation, account or subscription is needed to read the Markdown
 ## Open education and participation
 
 Original educational material is available under [CC BY-SA 4.0](LICENSE.md). See [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [review policy](REVIEW.md) and [legal accuracy register](review-register.md). Educators and learners may adapt the curriculum under the license; independently verify any jurisdiction-specific content. Report errors through the repository's issue templates without sharing private case details. The Iowa focus is intentional; adaptations for other jurisdictions require independent legal verification.
+
+Part of the [Honey Badger Universe workshop](https://github.com/James-HoneyBadger/James-HoneyBadger#philosophy--open-source-commitment). Built for curiosity; shared for anyone interested.
