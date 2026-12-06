@@ -18,11 +18,28 @@ Public working project. The curriculum is public alpha material on `main`, with 
 
 All classroom cases are fictional. Do not submit simulated documents to a court. Instructors provide general education only, not individualized advice or representation.
 
+## Start here
+
+| Reader | Suggested starting point |
+| --- | --- |
+| New to small claims | [Before representing yourself](docs/00-pro-se.md), then the [student handbook](docs/student-handbook.md) |
+| Preparing for class | [Fictional PrairieLink case](casebook/prairielink.md) |
+| Teaching the course | [Instructor lesson plans](instructor/lesson-plans.md) |
+| Checking a legal statement | [Legal accuracy register](review-register.md) and [review policy](REVIEW.md) |
+
+If you are involved in a real case, use the official notice and court orders to
+identify your own deadlines. A classroom example is not a deadline calculator
+or a filing template. The handbook is a learning resource, not a substitute
+for a licensed Iowa attorney.
+
 ## Official starting points
 
 - [Iowa Judicial Branch: small claims](https://www.iowacourts.gov/for-the-public/representing-yourself/small-claims)
 - [Iowa Code](https://www.legis.iowa.gov/law/iowaCode)
 - [Iowa court rules](https://www.legis.iowa.gov/law/courtrules/courtruleslistings)
+- [Official court forms](https://www.iowacourts.gov/for-the-public/court-forms/)
+- [Current civil court fees](https://www.iowacourts.gov/for-the-public/representing-yourself/civil-court-fees)
+- [Protecting personal information](https://www.iowacourts.gov/for-the-public/representing-yourself/protecting-personal-information)
 
 No software installation, account or subscription is needed to read the Markdown materials.
 
