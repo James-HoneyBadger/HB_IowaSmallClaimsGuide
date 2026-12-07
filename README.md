@@ -1,8 +1,8 @@
-<p align="center"><img src="hb-classic-banner.svg" alt="Iowa Small Claims Guide — Independent educational resources; Honey Badger Universe LLC" width="960"></p>
+<p align="center"><img src="hb-classic-banner.svg" alt="Iowa Small Claims Guide — Independent personal educational resources" width="960"></p>
 
 # Honey Badger Guide to Understanding the Iowa Small Claims Court
 
-*Honey Badger Universe LLC*
+*James-HoneyBadger — independent personal educational project*
 
 **IMPORTANT — EDUCATIONAL MATERIAL ONLY. NOTHING IN THIS PROJECT IS LEGAL ADVICE.** Seek qualified, licensed Iowa legal counsel for any clarification or questions about your own circumstances. Verify current statutes, court rules, forms and orders before acting. This is an independent project, not affiliated with or endorsed by any court, government agency or organization.
 
@@ -47,4 +47,4 @@ No software installation, account or subscription is needed to read the Markdown
 
 Original educational material is available under [CC BY-SA 4.0](LICENSE.md). See [contribution guidelines](CONTRIBUTING.md), [code of conduct](CODE_OF_CONDUCT.md), [review policy](REVIEW.md) and [legal accuracy register](review-register.md). Educators and learners may adapt the curriculum under the license; independently verify any jurisdiction-specific content. Report errors through the repository's issue templates without sharing private case details. The Iowa focus is intentional; adaptations for other jurisdictions require independent legal verification.
 
-Part of the [Honey Badger Universe workshop](https://github.com/James-HoneyBadger/James-HoneyBadger#philosophy--open-source-commitment). Built for curiosity; shared for anyone interested.
+Maintained by [James-HoneyBadger](https://github.com/James-HoneyBadger) as a personal educational project, separate from Honey Badger Universe LLC.
